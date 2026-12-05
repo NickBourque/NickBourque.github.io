@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "totals": {
-    "github": 160,
-    "gitlab": 4311,
-    "combined": 4471
+    "github": 165,
+    "gitlab": 4333,
+    "combined": 4498
   },
-  "max": 214,
+  "max": 257,
   "weeks": [
     {
       "weekStart": "2025-11-30",
       "monthLabel": "",
       "gh": 0,
-      "gl": 20,
-      "total": 20,
+      "gl": 4,
+      "total": 4,
       "level": 1
     },
     {
@@ -101,7 +101,7 @@
       "gh": 0,
       "gl": 58,
       "total": 58,
-      "level": 2
+      "level": 1
     },
     {
       "weekStart": "2026-02-22",
@@ -141,7 +141,7 @@
       "gh": 0,
       "gl": 57,
       "total": 57,
-      "level": 2
+      "level": 1
     },
     {
       "weekStart": "2026-03-29",
@@ -221,7 +221,7 @@
       "gh": 0,
       "gl": 111,
       "total": 111,
-      "level": 3
+      "level": 2
     },
     {
       "weekStart": "2026-06-07",
@@ -253,7 +253,7 @@
       "gh": 4,
       "gl": 58,
       "total": 62,
-      "level": 2
+      "level": 1
     },
     {
       "weekStart": "2026-07-05",
@@ -277,7 +277,7 @@
       "gh": 5,
       "gl": 118,
       "total": 123,
-      "level": 3
+      "level": 2
     },
     {
       "weekStart": "2026-07-26",
@@ -309,7 +309,7 @@
       "gh": 0,
       "gl": 59,
       "total": 59,
-      "level": 2
+      "level": 1
     },
     {
       "weekStart": "2026-08-23",
@@ -325,7 +325,7 @@
       "gh": 0,
       "gl": 124,
       "total": 124,
-      "level": 3
+      "level": 2
     },
     {
       "weekStart": "2026-09-06",
@@ -341,7 +341,7 @@
       "gh": 10,
       "gl": 108,
       "total": 118,
-      "level": 3
+      "level": 2
     },
     {
       "weekStart": "2026-09-20",
@@ -349,7 +349,7 @@
       "gh": 3,
       "gl": 58,
       "total": 61,
-      "level": 2
+      "level": 1
     },
     {
       "weekStart": "2026-09-27",
@@ -357,7 +357,7 @@
       "gh": 0,
       "gl": 114,
       "total": 114,
-      "level": 3
+      "level": 2
     },
     {
       "weekStart": "2026-10-04",
@@ -397,7 +397,7 @@
       "gh": 16,
       "gl": 164,
       "total": 180,
-      "level": 4
+      "level": 3
     },
     {
       "weekStart": "2026-11-08",
@@ -405,7 +405,7 @@
       "gh": 12,
       "gl": 44,
       "total": 56,
-      "level": 2
+      "level": 1
     },
     {
       "weekStart": "2026-11-15",
@@ -413,7 +413,7 @@
       "gh": 8,
       "gl": 162,
       "total": 170,
-      "level": 4
+      "level": 3
     },
     {
       "weekStart": "2026-11-22",
@@ -426,9 +426,9 @@
     {
       "weekStart": "2026-11-29",
       "monthLabel": "",
-      "gh": 6,
-      "gl": 208,
-      "total": 214,
+      "gh": 11,
+      "gl": 246,
+      "total": 257,
       "level": 4
     }
   ]
