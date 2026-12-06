@@ -1,23 +1,15 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "totals": {
-    "github": 165,
-    "gitlab": 4333,
-    "combined": 4498
+    "github": 170,
+    "gitlab": 4329,
+    "combined": 4499
   },
-  "max": 257,
+  "max": 262,
   "weeks": [
     {
-      "weekStart": "2025-11-30",
-      "monthLabel": "",
-      "gh": 0,
-      "gl": 4,
-      "total": 4,
-      "level": 1
-    },
-    {
       "weekStart": "2025-12-07",
-      "monthLabel": "Dec",
+      "monthLabel": "",
       "gh": 0,
       "gl": 75,
       "total": 75,
@@ -229,7 +221,7 @@
       "gh": 0,
       "gl": 130,
       "total": 130,
-      "level": 3
+      "level": 2
     },
     {
       "weekStart": "2026-06-14",
@@ -426,10 +418,18 @@
     {
       "weekStart": "2026-11-29",
       "monthLabel": "",
-      "gh": 11,
+      "gh": 16,
       "gl": 246,
-      "total": 257,
+      "total": 262,
       "level": 4
+    },
+    {
+      "weekStart": "2026-12-06",
+      "monthLabel": "Dec",
+      "gh": 0,
+      "gl": 0,
+      "total": 0,
+      "level": 0
     }
   ]
 }
