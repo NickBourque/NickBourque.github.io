@@ -10,6 +10,7 @@
     - "Primary architect and owner of the public REST API (v2/v3), with user-scoped tokens and role-based access control."
     - "Built the audit log system for compliance traceability, and a differential patching system that cut deployment bandwidth and sped up content delivery to devices."
     - "Maintains the OAuth2/SAML sign-in layer with impersonation and session management, using Laravel, SQL and MQTT for high-volume real-time sync."
+    - "Uses Claude Code daily, builds skills and pipelines of skills, and has worked on ArborXR's MCP server."
 
 - years: "2020 – 2022"
   title: "Senior Software Engineer"

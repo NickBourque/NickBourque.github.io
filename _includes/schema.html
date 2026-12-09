@@ -13,7 +13,7 @@
 {%- assign page_type = page.schema_type | default: "WebPage" -%}
 {%- assign knows = "" | split: "" -%}
 {%- for group in site.data.skills -%}{%- assign knows = knows | concat: group.skills -%}{%- endfor -%}
-{%- assign topics = "Software architecture,Backend development,SaaS platforms,REST API design,XR device management,Mobile device management (MDM),Educational technology" | split: "," -%}
+{%- assign topics = "Software architecture,Backend development,SaaS platforms,REST API design,XR device management,Mobile device management (MDM),Educational technology,AI-assisted software development,Model Context Protocol (MCP)" | split: "," -%}
 {%- assign knows = topics | concat: knows -%}
 <script type="application/ld+json">
 {

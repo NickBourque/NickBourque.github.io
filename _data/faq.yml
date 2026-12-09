@@ -12,6 +12,9 @@
 - question: "What technologies does Nick Bourque work with?"
   answer: "Day to day, Nick works with PHP and Laravel, PostgreSQL, MySQL, TypeScript, Vue.js and REST API design. He regularly uses Redis, Docker, MQTT, OAuth2/SAML and CI/CD, and has shipped work with WebRTC, WebGL and Canvas, Vite and Webpack."
 
+- question: "How does Nick Bourque use AI in his work?"
+  answer: "Nick uses Claude Code every day for ideation, research, writing RFCs and validating designs and architecture. He builds Claude Code skills and pipelines of skills that chain them together, and has worked on ArborXR's MCP server. He keeps system design and architecture decisions for himself, using AI to inform and check them."
+
 - question: "Where did Nick Bourque work before ArborXR?"
   answer: "From 2020 to 2022 Nick was a senior software engineer at Binogi Studios, building backend systems for localized animated lessons shipped to dozens of international markets. From 2017 to 2020 he was lead developer at Guild Software, leading a B2B SaaS platform for professional associations with tens of thousands of members."
 
