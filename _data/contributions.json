@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "totals": {
     "github": 184,
-    "gitlab": 4487,
-    "combined": 4671
+    "gitlab": 4504,
+    "combined": 4688
   },
   "max": 262,
   "weeks": [
@@ -11,8 +11,8 @@
       "weekStart": "2025-12-07",
       "monthLabel": "",
       "gh": 0,
-      "gl": 38,
-      "total": 38,
+      "gl": 35,
+      "total": 35,
       "level": 1
     },
     {
@@ -427,8 +427,8 @@
       "weekStart": "2026-12-06",
       "monthLabel": "Dec",
       "gh": 14,
-      "gl": 195,
-      "total": 209,
+      "gl": 215,
+      "total": 229,
       "level": 4
     }
   ]
