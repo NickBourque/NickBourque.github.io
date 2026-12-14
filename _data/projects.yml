@@ -7,16 +7,16 @@
   role: "Creator"
   summary: "A cozy-chaos game about a very cute paper goose with a very bad habit."
   description: |
-    Poopy Goose is the game I'm building under my indie label, Poopy Goose Studio. You play a sweet
+    Poopy Goose is the game I'm building under my indie label, Poopy Goose Software. You play a sweet
     goose with no manners, waddling through a little world made of paper: swipe snacks, honk at the
     worst possible moment, and turn everyone's tidy plans into feathery mayhem. He means well. Mostly.
 
     Everything in it is a flat paper cut-out with a thick ink outline and a white sticker border,
     standing in a small 3D diorama, so characters turn like sheets of card rather than 3D models.
-    The game is built in Unity, and the studio site runs the same paper world in the browser with three.js.
+    The game is built in Unity, and its website runs the same paper world in the browser with three.js.
   tech: ["Unity", "C#", "three.js", "Illustration"]
   image: "/assets/img/projects/poopy-goose.jpg"
-  image_alt: "The Poopy Goose Studio logo beside the goose, a white paper cut-out goose with an orange beak, shouting HONK!"
+  image_alt: "The Poopy Goose Software logo beside the goose, a white paper cut-out goose with an orange beak, shouting HONK!"
   note: "Platforms and release date: to be honked."
   links:
     - label: "Visit poopygoose.studio"
@@ -28,5 +28,5 @@
   schema_type: "VideoGame"
   genre: "Cozy comedy"
   studio:
-    name: "Poopy Goose Studio"
+    name: "Poopy Goose Software"
     url: "https://poopygoose.studio"
