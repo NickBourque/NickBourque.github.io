@@ -1,0 +1,45 @@
+<!doctype html>
+<!-- LinkedIn banner source, 1584x396. Open with ?dark for the dark version.
+     Palette and contour maths match _sass/_tokens.scss and assets/js/app.js.
+     The lower left stays empty because LinkedIn puts the profile photo there. -->
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@700;900&family=Figtree:wght@400;600;700&family=Red+Hat+Mono:wght@400;500&display=block">
+<style>
+:root{--bg:#EBF1F5;--surface:#F7FAFC;--ink:#10263A;--muted:#485E72;--line:#A9BED0;--major:#8FB8C9;--buoy:#E89B2E;--tide:#1F5C8B}
+.dark{--bg:#0D1824;--surface:#142332;--ink:#E6EEF4;--muted:#95AABC;--line:#2B4560;--major:#35597A;--buoy:#F4B14F;--tide:#6FAEE0}
+*{box-sizing:border-box;margin:0}
+body{width:1584px;height:396px;overflow:hidden;position:relative;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+.topo{position:absolute;inset:0;width:1584px;height:396px}
+.topo path{fill:none;stroke:var(--line);stroke-width:1.2}
+.topo path.major{stroke:var(--major);stroke-width:2}
+.copy{position:absolute;left:510px;top:50%;transform:translateY(-50%)}
+.mono{font:400 21px 'Red Hat Mono',monospace;color:var(--muted)}
+h1{font:900 76px/.86 'Darker Grotesque',sans-serif;letter-spacing:-.01em;margin:14px 0 30px;white-space:nowrap}
+h1 span{color:var(--tide)}
+.site{display:flex;align-items:center;gap:12px;font:700 25px/1 'Figtree',sans-serif}
+.site svg{width:42px}
+.pin{position:absolute;left:1440px;top:236px;width:26px;height:26px;margin:-13px;border-radius:50%;background:var(--buoy);box-shadow:0 0 0 6px var(--bg),0 0 0 9px var(--buoy)}
+.tag{position:absolute;left:1440px;top:128px;transform:translateX(-50%);background:var(--surface);border:2px solid var(--ink);border-radius:8px;padding:8px 14px;font:400 19px/1.35 'Red Hat Mono',monospace;color:var(--muted);white-space:nowrap}
+.tag b{font-weight:500;color:var(--ink)}
+</style>
+<svg class="topo" viewBox="0 0 1584 396"></svg>
+<div class="copy">
+  <p class="mono">44.6488° N, 63.5752° W</p>
+  <h1>Senior software engineer<br>on the <span>Atlantic coast</span>.</h1>
+  <div class="site"><svg viewBox="6 17 52 38"><path d="M8 54 L26 24 L36 38 L42 30 L56 54 Z" fill="var(--tide)"/><circle cx="26" cy="24" r="5.4" fill="var(--buoy)"/></svg>nick-bourque.ca</div>
+</div>
+<div class="tag">You are here<br><b>Halifax, NS</b></div>
+<div class="pin"></div>
+<script>
+if(location.search==='?dark')document.documentElement.className='dark';
+const svg=document.querySelector('.topo');
+for(const [cx,cy,n,step,seed] of [[1440,236,15,20,1.2],[200,330,15,20,4]])for(let k=1;k<=n;k++){
+  let d='';
+  for(let j=0;j<=96;j++){
+    const t=j/96*Math.PI*2,r=k*step*(1+.09*Math.sin(3*t+seed+k*.35)+.05*Math.sin(5*t+seed*2-k*.2)+.03*Math.sin(8*t+k));
+    d+=(j?'L':'M')+(cx+r*Math.cos(t)*1.35).toFixed(1)+' '+(cy+r*Math.sin(t)).toFixed(1);
+  }
+  const p=document.createElementNS('http://www.w3.org/2000/svg','path');
+  p.setAttribute('d',d+'Z');if(k%5===0)p.setAttribute('class','major');svg.append(p);
+}
+</script>
